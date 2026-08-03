@@ -101,5 +101,6 @@ def main():
     plt.savefig("grayscale_histogram.png")
     plt.close()
 
+
 if __name__ == "__main__":
     main()
